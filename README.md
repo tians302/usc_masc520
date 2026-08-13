@@ -55,7 +55,7 @@ python3 examples/hello.py
 Expected output:
 
 ```text
-Hello, world from Python!
+Hello world from Python!
 ```
 
 ### JavaScript
@@ -69,7 +69,7 @@ node examples/hello.js
 Expected output:
 
 ```text
-Hello, world from JavaScript!
+Hello world from JavaScript!
 ```
 
 ### Jupyter Notebook
@@ -96,7 +96,7 @@ gfortran examples/hello.f90 -o hello_fortran
 Expected output may contain leading spaces, depending on the compiler:
 
 ```text
-Hello, world from Fortran!
+Hello world from Fortran!
 ```
 
 The compiled executable is ignored by `.gitignore`; the source file remains
