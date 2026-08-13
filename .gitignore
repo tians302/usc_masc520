@@ -1,0 +1,82 @@
+# ------------------------------------------------------------
+# MASC 520 lecture materials
+# ------------------------------------------------------------
+# Keep editable lecture decks locally, but do not publish them in this repo.
+/slides/*.pptx
+/slides/*.ppt
+/MASC520-*.pptx
+~$*.pptx
+
+# Optional exported slide artifacts
+/slides/*.pdf
+/slides/*-notes.pdf
+
+# ------------------------------------------------------------
+# Operating-system and editor files
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Jupyter creates temporary checkpoint folders.
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# JavaScript / Node.js
+# ------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ------------------------------------------------------------
+# Fortran and compiled programs
+# ------------------------------------------------------------
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+/build/
+/bin/
+
+# Local executable produced by the README example.
+/hello_fortran
+
+# ------------------------------------------------------------
+# Generated results and local secrets
+# ------------------------------------------------------------
+/results/
+/output/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Add project-specific large data patterns here when needed.
+# /data/raw/
